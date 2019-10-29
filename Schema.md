@@ -41,6 +41,7 @@
 * `post_id` references `posts`, indicates which post comment was made under
 * `parent_comment_id` references `comments`, indicates (if any) comment the comment was a reply to
 * index on `author_id, post_id`
+
 ### `friends`
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
@@ -50,9 +51,8 @@
 | `pending`     | boolean   | not null, inclusion            |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
-
-*`request_id` references `users`, indicates who sent friend request
-*`received_id` references `users`, indicates who received request
+* `request_id` references `users`, indicates who sent friend request
+* `received_id` references `users`, indicates who received request
 * index on `[:request_id, :received_id], unique: true`
 
 ### `likes`
