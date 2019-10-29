@@ -62,5 +62,5 @@
 | `user_id`      | integer   | not null, indexed, foreign_key |
 | `likable_id`   | integer   | not null, indexed, foreign_key |
 | `likable_type` | string    | not null                       |
-*`user_id` references `users`, indicates the liker
-*index on `[user_id, likable_id, likable_type], unique: true`
+* `user_id` references `users`, indicates the liker
+* index on `[user_id, likable_id, likable_type], unique: true`
