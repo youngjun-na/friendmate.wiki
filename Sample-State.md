@@ -1,3 +1,4 @@
+```javascript
 entities: {
   users: {
     1: {
@@ -52,7 +53,7 @@ entities: {
         parent_comment_id: 2
     }
   }
-  
+  ```
 
 
      
