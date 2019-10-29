@@ -50,6 +50,7 @@
 | `pending`     | boolean   | not null, inclusion            |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
+
 *`request_id` references `users`, indicates who sent friend request
 *`received_id` references `users`, indicates who received request
 * index on `[:request_id, :received_id], unique: true`
