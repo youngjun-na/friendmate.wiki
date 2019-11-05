@@ -2,12 +2,12 @@ Component Organization:
 
 * `Root`
 
-&ensp; * `App`
+  * `App`
 
-&ensp;&ensp; * `NavBar`
+    * `NavBar`
 
-&ensp;&ensp; * `Main Components`
+    * `Main Components`
 
-&ensp;&ensp; * `Footer`
+    * `Footer`
 
 Main Component Route Organization:
