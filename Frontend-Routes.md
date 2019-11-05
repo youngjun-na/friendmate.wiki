@@ -14,4 +14,5 @@ Main Component Route Organization:
 
 * `/`
   * `Splash`
-* `feed`
+* `/feed`
+* `daf`
