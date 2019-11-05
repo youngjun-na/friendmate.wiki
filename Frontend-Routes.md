@@ -17,10 +17,10 @@ Main Component Route Organization:
       * `CommentComponent
         * `Likes`
 * `/profile/:userId`
-  *  `ProfilComponent`
+  *  `ProfileComponent`
+  * `/albums` 
   *  `WallIndex`
     * `WallIndexItem` (PostComponent)
       * `CommentComponent
         * `Likes`
-* `/groups/:groupId`
-* `/events/:groupId`
+* `/albums/:albumId`
