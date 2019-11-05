@@ -53,6 +53,36 @@ entities: {
         parent_comment_id: 2
     }
   }
+  likes: {
+   1: {
+        id: 1,
+        likable_type: "comment",
+        likable_id: 1,
+        user_id: 1
+    }
+   2: {
+       id: 2,
+       likable_type: "post",
+       likable_id: 1,
+       user_id: 2,
+   }
+  }
+  friends: {
+   1: {
+        id: 1,
+        request_id: 1,
+        received_id: 2,
+        pending: false,
+        updated_at: <Date>
+      }
+   2: {
+        id: 2,
+        request_id: 3,
+        received_id: 1,
+        pending: true,
+        updated_at: <Date>
+      }
+    }
   ```
 
 
