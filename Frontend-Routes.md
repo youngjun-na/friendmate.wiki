@@ -11,3 +11,7 @@ Component Organization:
     * `Footer`
 
 Main Component Route Organization:
+
+* `/`
+  *`Splash`
+* `feed`
