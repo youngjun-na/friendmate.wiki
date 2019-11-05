@@ -23,6 +23,7 @@
 | `host_id`     | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
+
 * `author_id` references `users`, indicates author of post
 * `host_id` references `users`, indicates whose wall post was made
 * index on `author_id, host_id`
@@ -64,3 +65,12 @@
 | `likable_type` | string    | not null                       |
 * `user_id` references `users`, indicates the liker
 * index on `[user_id, likable_id, likable_type], unique: true`
+
+### `albums`
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `user_id`     | integer   | not null, indexed, foreign_key |
+| `description` | string    | not null                       |
+* `user_id` references `users`, indicates the creator of album
+* index on `id, user_id`
