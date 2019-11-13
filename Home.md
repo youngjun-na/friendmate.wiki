@@ -1,4 +1,4 @@
-###Welcome to Friendmate
+### Welcome to Friendmate
 
 This is a clone of Facebook
 
