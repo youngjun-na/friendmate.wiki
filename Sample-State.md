@@ -1,3 +1,4 @@
+*** conver to camelCase, change to better reflect App state
 ```javascript
 entities: {
   users: {
