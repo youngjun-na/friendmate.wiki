@@ -2,7 +2,7 @@
 Friendmate is a Social Networking App that is the all-in-one destination for keeping updated on your friends while also forging new connections. Share your thoughts, memories, and photos and explore what Friendmate has to offer!
 
 ## Basic Features
-## 1. Hosting on Heroku (0.5 Days)
+### 1. Hosting on Heroku (0.5 Days)
 
 ### 2. New account creation, login, and guest/demo login (1.5 Days)
 * Users can sign up, sign in, log out
