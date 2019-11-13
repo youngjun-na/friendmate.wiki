@@ -1,4 +1,3 @@
-*** conver to camelCase, change to better reflect App state
 ```javascript
 entities: {
   users: {
@@ -85,7 +84,16 @@ entities: {
    }
   }
 
-    }
+}
+errors: {
+  session: []
+}
+session: {
+  id: 1
+}
+ui: {
+  modal: null
+}
   ```
 
 
