@@ -10,16 +10,16 @@ Main Component Route Organization:
 * `/`
   * `Splash`
 * `/feed`
-  *  `ProfilComponent`
+  *  `ProfileComponent`
   *  `FeedIndex`
     * `FeedIndexItem`(PostComponent)
+      * `Likes`
       * `CommentComponent
         * `Likes`
 * `/profile/:userId`
   *  `ProfileComponent`
-  * `/albums` 
   *  `WallIndex`
     * `WallIndexItem` (PostComponent)
+      * `Likes`
       * `CommentComponent
         * `Likes`
-* `/albums/:albumId`
