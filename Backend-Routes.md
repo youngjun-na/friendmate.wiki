@@ -5,21 +5,21 @@
 ### API Endpoints
 ***
 #### `users`
-* `GET /api/users/:userId` - Returns user info 
+* `GET /api/users/:user_id` - Returns user info 
 * `GET /api/users` - Returns all user info
 * `POST /api/users/` - Sign up
-* `PATCH /api/users/:userId` - Edit user info
+* `PATCH /api/users/:user_id` - Edit user info
 #### `session`
 * `POST /api/session` - Log in
 * `DELETE /api/session` - Log out
 #### `posts`
-* `GET /api/feeds/:userId` - Returns posts made by/posted onto a single user
-* `GET /api/walls/:userId` - Returns posts posted onto a single user's page
+* `GET /api/feeds/:user_id` - Returns posts made by/posted onto a single user
+* `GET /api/walls/:user_id` - Returns posts posted onto a single user's page
 * `POST /api/walls` - Create post
 * `PATCH /api/posts/:id` - Edit post
 * `DELETE /api/posts/:id` - Remove post
 #### `comments`
-* `GET /api/comments` - Returns all comments associated with a `:postId`
+* `GET /api/comments` - Returns all comments associated with a `:post_id`
 * `GET /api/comments/:id` - Returns single comment
 * `POST /api/comments` - Create comment
 * `PATCH /api/comments/:id` - Edit comment
