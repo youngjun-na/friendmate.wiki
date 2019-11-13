@@ -4,7 +4,6 @@ Component Organization:
   * `App`
     * `NavBar`
     * `Main Components`
-    * `Footer`
 
 Main Component Route Organization:
 
