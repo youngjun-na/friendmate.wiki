@@ -4,51 +4,57 @@ entities: {
   users: {
     1: {
         id: 1,
-        first_name: "Theodore",
-        last_name: "Roosevelt",
-        email: "ruffrider@usa.gov",
-        birthday: "10/27/1858",
-        gender: "M"
+        firstName: "Ron",
+        lastName: "Swanson",
+        email: "rswanson@pawnee.gov",
+        birthday: "4/21/1962",
+        gender: "Male",
+        friendslists: [2, 3, 5, 7],
+        pending: [4, 6],
     }
     2: {
         id: 2,
-        first_name: "Dwight",
-        last_name: "Eisenhower",
-        email: "ilikeike@usa.gov",
-        birthday: "10/14/1890",
-        gender: "M"
+        firstName: "Leslie",
+        lastName: "Knope",
+        email: "lknope@pawnee.gov",
+        birthday: "1/18/1975",
+        gender: "Female"
+        friendslists: [1, 3, 5, 9],
+        pending: [4,10],
     }
   }
   posts: {
     1: {
         id: 1,
-        body: "I heard Cuba is beautiful this time of year!",
-        author_id: 1,
-        host_id: 1
+        body: "That's all it should take to open a business in this country.",
+        authorId: 1,
+        hostId: 1,
+        commentIds: [1]
+        likeIds: [1]
     }
     2: {
         id: 2,
-        body: "Do you remember that guy Franky?",
-        author_id: 2,
-        host_id: 2
+        body: "What I hear when I'm being yelled at is people caring really loudly at me",
+        authorId: 2,
+        hostId: 2,
     }
   }
   comments: {
     1: {
         id: 1,
-        body: "I'll always remember San Juan!",
+        body: “When I eat, it is the food that is scared.”,
         author_id: 1,
         post_id: 1,
     }
     2: {
         id: 2,
-        body: "I don't remember him",
+        body: “Fishing relaxes me.",
         author_id: 1,
         post_id: 2
     }
     3: {
         id: 3,
-        body: "Aren't you two related?",
+        body: " You're a beautiful, talented, brilliant, powerful musk ox.",
         author_id: 2,
         post_id: 2,
         parent_comment_id: 2
