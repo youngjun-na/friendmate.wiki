@@ -34,3 +34,8 @@ Friendmate is a Social Networking App that is the all-in-one destination for kee
 ### 8. Likes (1 Day)
 * Users are able to like/unlike posts and comments.
 
+## Bonus Features
+### Search
+### Comment replies to comments
+### Albums
+### Messenger
