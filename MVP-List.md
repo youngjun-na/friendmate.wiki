@@ -1,6 +1,7 @@
 ### Description
 
 ********* Detailed description here
+***** Add estimated time for each MVP
 
 ### 1. Hosting on Heroku
 
