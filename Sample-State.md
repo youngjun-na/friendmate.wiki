@@ -37,58 +37,54 @@ entities: {
         body: "What I hear when I'm being yelled at is people caring really loudly at me",
         authorId: 2,
         hostId: 2,
+        commentIds: [2, 3]
+        likeIds: [2]
     }
   }
   comments: {
     1: {
         id: 1,
         body: “When I eat, it is the food that is scared.”,
-        author_id: 1,
-        post_id: 1,
+        authorId: 1,
+        postId: 1,
+        likeIds: []
     }
     2: {
         id: 2,
         body: “Fishing relaxes me.",
-        author_id: 1,
-        post_id: 2
+        authorId: 1,
+        postId: 2,
+        likeIds: [3]
     }
     3: {
         id: 3,
         body: " You're a beautiful, talented, brilliant, powerful musk ox.",
-        author_id: 2,
-        post_id: 2,
-        parent_comment_id: 2
+        authorId: 2,
+        postId: 2,
+        likeIds: []
     }
   }
   likes: {
    1: {
         id: 1,
-        likable_type: "comment",
-        likable_id: 1,
-        user_id: 1
+        likableType: "Post",
+        likableId: 1,
+        userId: 1
     }
    2: {
        id: 2,
-       likable_type: "post",
-       likable_id: 1,
-       user_id: 2,
+        likableType: "Post",
+        likableId: 2,
+        userId: 2
+   }
+   3: {
+       id: 3,
+        likableType: "Comment",
+        likableId: 2,
+        userId: 2
    }
   }
-  friends: {
-   1: {
-        id: 1,
-        request_id: 1,
-        received_id: 2,
-        pending: false,
-        updated_at: <Date>
-      }
-   2: {
-        id: 2,
-        request_id: 3,
-        received_id: 1,
-        pending: true,
-        updated_at: <Date>
-      }
+
     }
   ```
 
